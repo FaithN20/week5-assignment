@@ -1,0 +1,26 @@
+/* Simple styling so boxes are visible */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 2rem;
+  background: #f5f7fa;
+  color: #333;
+  transition: background 0.3s, color 0.3s;
+}
+
+body.dark {
+  background: #222;
+  color: #eee;
+}
+
+section {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+button {
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.8rem;
+}
